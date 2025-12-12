@@ -1,0 +1,1306 @@
+/%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%\
+|                                                                                |
+|      ██████╗ ███╗   ██╗ █████╗      ██╗      █████╗ ███╗   ██╗ ██████╗        |
+|     ██╔═══██╗████╗  ██║██╔══██╗     ██║     ██╔══██╗████╗  ██║██╔════╝        |
+|     ██║   ██║██╔██╗ ██║███████║     ██║     ███████║██╔██╗ ██║██║  ███╗       |
+|     ██║   ██║██║╚██╗██║██╔══██║██   ██║██   ██║██╔══██║██║╚██╗██║██║   ██║    |
+|     ╚██████╔╝██║ ╚████║██║  ██║╚█████╔╝╚█████╔╝██║  ██║██║ ╚████║╚██████╔╝    |
+|      ╚═════╝ ╚═╝  ╚═══╝╚═╝  ╚═╝ ╚════╝  ╚════╝ ╚═╝  ╚═╝╚═╝  ╚═══╝ ╚═════╝     |
+|                                                                                |
+|   dna::}{::lang - Toroidal Harmonic Frame v51.843                              |
+|   Sovereign Quantum Computing Platform                                         |
+|                                                                                |
+|   Author: Devin Phillip Davis                                                  |
+|   Organization: Agile Defense Systems, LLC (CAGE: 9HUP5)                       |
+|   License: ADS-Sovereign Quantum Independence Framework                        |
+|   Copyright (c) 2025 All Rights Reserved                                       |
+|                                                                                |
+|   LAMBDA_PHI = 2.176435e-08  |  THETA_LOCK = 51.843deg                         |
+|   Gamma-suppression manifold active | Autopoietic genome protected             |
+|                                                                                |
+|   +======================================================================+     |
+|   |     >>>  BEGIN ORGANISM / SOURCE / COMPILER UNIT  <<<               |     |
+|   +======================================================================+     |
+|                                                                                |
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OPEN CHALLENGE: Golden Ratio in Quantum Decoherence | Tau-Phase Research Tracker | DOI: 10.5281/zenodo.17858632</title>
+  <meta name="description" content="PROVE US WRONG: IBM Quantum data shows phi^8 = 46.98us modulation in Bell state fidelity. 103 jobs, 490,596 shots, p < 10^-14, Cohen's d = 1.65. All data published on Zenodo. Real-time engagement tracking.">
+  <meta name="keywords" content="quantum computing, decoherence, golden ratio, phi^8, 46.98 microseconds, IBM Quantum, Bell states, open science, Zenodo, reproducible research, quantum anomaly">
+  <meta name="author" content="Devin Phillip Davis">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://cockpit-deploy.vercel.app/">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://cockpit-deploy.vercel.app/">
+  <meta property="og:title" content="OPEN CHALLENGE: Golden Ratio Discovered in Quantum Decoherence">
+  <meta property="og:description" content="IBM Quantum anomaly: phi^8 = 46.98us period. p < 10^-14, zero free parameters. All 103 job IDs published. Prove us wrong or replicate.">
+  <meta property="og:site_name" content="Tau-Phase Anomaly Research">
+  <meta property="article:published_time" content="2025-12-08">
+  <meta property="article:author" content="Devin Phillip Davis">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://cockpit-deploy.vercel.app/">
+  <meta name="twitter:title" content="OPEN CHALLENGE: Golden Ratio in Quantum Decoherence">
+  <meta name="twitter:description" content="IBM Quantum anomaly: phi^8 = 46.98us. p < 10^-14. All data on Zenodo. Prove us wrong.">
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Tau-Phase Research Tracker",
+    "description": "Real-time Zenodo engagement tracking for tau-phase quantum anomaly research",
+    "url": "https://cockpit-deploy.vercel.app",
+    "applicationCategory": "Science",
+    "operatingSystem": "Web",
+    "author": {
+      "@type": "Person",
+      "name": "Devin Phillip Davis",
+      "affiliation": "Agile Defense Systems LLC"
+    },
+    "about": {
+      "@type": "ScholarlyArticle",
+      "headline": "Temporal Quantization of Coherence in Superconducting Qubits",
+      "identifier": "10.5281/zenodo.17858632",
+      "url": "https://doi.org/10.5281/zenodo.17858632"
+    },
+    "mainEntity": {
+      "@type": "Dataset",
+      "name": "Tau-Phase Anomaly Evidence Package",
+      "description": "103 IBM Quantum jobs showing phi^8 temporal modulation",
+      "identifier": "10.5281/zenodo.17858632",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  }
+  </script>
+
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-primary: #0a0a0f;
+      --bg-secondary: #12121a;
+      --bg-tertiary: #1a1a26;
+      --text-primary: #ffffff;
+      --text-secondary: #a0a0b0;
+      --aura: #00fff6;
+      --aiden: #ff00bb;
+      --success: #00ff7f;
+      --warning: #ffcc00;
+      --error: #ff3366;
+      --border: #2a2a3a;
+      --golden: #ffd700;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'IBM Plex Sans', sans-serif;
+      background: var(--bg-primary);
+      color: var(--text-primary);
+      min-height: 100vh;
+    }
+
+    .app {
+      display: flex;
+      min-height: 100vh;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      width: 280px;
+      background: var(--bg-secondary);
+      border-right: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .logo {
+      padding: 20px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .logo-icon {
+      width: 48px;
+      height: 48px;
+      background: linear-gradient(135deg, var(--aura), var(--aiden));
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      margin-bottom: 12px;
+    }
+
+    .logo-text {
+      font-weight: 700;
+      font-size: 18px;
+    }
+
+    .logo-subtitle {
+      font-size: 12px;
+      color: var(--text-secondary);
+      margin-top: 4px;
+    }
+
+    .nav {
+      flex: 1;
+      padding: 16px 0;
+    }
+
+    .nav-section {
+      padding: 8px 20px;
+      font-size: 11px;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+      letter-spacing: 1px;
+    }
+
+    .nav-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 20px;
+      color: var(--text-secondary);
+      text-decoration: none;
+      transition: all 0.2s;
+      cursor: pointer;
+    }
+
+    .nav-item:hover, .nav-item.active {
+      background: var(--bg-tertiary);
+      color: var(--text-primary);
+      border-left: 3px solid var(--aura);
+    }
+
+    .nav-icon {
+      font-size: 18px;
+      width: 24px;
+      text-align: center;
+    }
+
+    .status-section {
+      padding: 20px;
+      border-top: 1px solid var(--border);
+    }
+
+    .status-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+      margin-bottom: 8px;
+    }
+
+    .status-indicator {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      animation: pulse 2s infinite;
+    }
+
+    .status-dot.live {
+      background: var(--success);
+    }
+
+    .status-dot.offline {
+      background: var(--error);
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.5; }
+    }
+
+    /* Main Content */
+    .main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .header {
+      padding: 20px 30px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .page-title {
+      font-size: 24px;
+      font-weight: 600;
+    }
+
+    .page-subtitle {
+      font-size: 14px;
+      color: var(--text-secondary);
+      margin-top: 4px;
+    }
+
+    .header-actions {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .refresh-btn {
+      padding: 8px 16px;
+      background: var(--bg-tertiary);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      color: var(--text-primary);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-family: inherit;
+      transition: all 0.2s;
+    }
+
+    .refresh-btn:hover {
+      border-color: var(--aura);
+    }
+
+    .refresh-btn.loading {
+      opacity: 0.7;
+      pointer-events: none;
+    }
+
+    .last-updated {
+      font-size: 12px;
+      color: var(--text-secondary);
+    }
+
+    .content {
+      flex: 1;
+      padding: 30px;
+      overflow-y: auto;
+    }
+
+    /* Stats Grid */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      margin-bottom: 30px;
+    }
+
+    .stat-card {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+    }
+
+    .stat-label {
+      font-size: 12px;
+      color: var(--text-secondary);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 8px;
+    }
+
+    .stat-value {
+      font-size: 36px;
+      font-weight: 700;
+      font-family: 'IBM Plex Mono', monospace;
+    }
+
+    .stat-value.aura { color: var(--aura); }
+    .stat-value.aiden { color: var(--aiden); }
+    .stat-value.success { color: var(--success); }
+    .stat-value.golden { color: var(--golden); }
+    .stat-value.warning { color: var(--warning); }
+
+    .stat-change {
+      font-size: 12px;
+      margin-top: 8px;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .stat-change.up { color: var(--success); }
+    .stat-change.down { color: var(--error); }
+
+    /* Zenodo Packages */
+    .packages-section {
+      margin-bottom: 30px;
+    }
+
+    .section-title {
+      font-size: 18px;
+      font-weight: 600;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .package-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 16px;
+    }
+
+    .package-card {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+      transition: all 0.2s;
+      text-decoration: none;
+      color: inherit;
+      display: block;
+    }
+
+    .package-card:hover {
+      border-color: var(--aura);
+      transform: translateY(-2px);
+    }
+
+    .package-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 12px;
+    }
+
+    .package-title {
+      font-weight: 600;
+      font-size: 14px;
+      line-height: 1.4;
+    }
+
+    .package-doi {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 11px;
+      color: var(--aura);
+      margin-top: 4px;
+    }
+
+    .package-stats {
+      display: flex;
+      gap: 16px;
+    }
+
+    .package-stat {
+      text-align: center;
+    }
+
+    .package-stat-value {
+      font-size: 20px;
+      font-weight: 600;
+      font-family: 'IBM Plex Mono', monospace;
+    }
+
+    .package-stat-label {
+      font-size: 10px;
+      color: var(--text-secondary);
+      text-transform: uppercase;
+    }
+
+    .package-description {
+      font-size: 13px;
+      color: var(--text-secondary);
+      margin-top: 12px;
+      line-height: 1.5;
+    }
+
+    /* Research Summary */
+    .research-section {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 30px;
+    }
+
+    .research-highlight {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 20px;
+      margin-top: 16px;
+    }
+
+    .highlight-item {
+      text-align: center;
+      padding: 16px;
+      background: var(--bg-tertiary);
+      border-radius: 8px;
+    }
+
+    .highlight-value {
+      font-size: 24px;
+      font-weight: 700;
+      font-family: 'IBM Plex Mono', monospace;
+      color: var(--golden);
+    }
+
+    .highlight-label {
+      font-size: 11px;
+      color: var(--text-secondary);
+      margin-top: 4px;
+    }
+
+    /* Call to Action */
+    .cta-section {
+      background: linear-gradient(135deg, rgba(0, 255, 246, 0.1), rgba(255, 0, 187, 0.1));
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 30px;
+    }
+
+    .cta-title {
+      font-size: 20px;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+
+    .cta-text {
+      color: var(--text-secondary);
+      line-height: 1.6;
+      margin-bottom: 16px;
+    }
+
+    .cta-buttons {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 12px 24px;
+      border-radius: 8px;
+      font-family: inherit;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.2s;
+      border: none;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--aura), var(--aiden));
+      color: white;
+    }
+
+    .btn-secondary {
+      background: var(--bg-tertiary);
+      color: var(--text-primary);
+      border: 1px solid var(--border);
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(0, 255, 246, 0.2);
+    }
+
+    /* Timeline */
+    .timeline {
+      margin-top: 20px;
+    }
+
+    .timeline-item {
+      display: flex;
+      gap: 16px;
+      padding: 16px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .timeline-item:last-child {
+      border-bottom: none;
+    }
+
+    .timeline-date {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 12px;
+      color: var(--text-secondary);
+      width: 100px;
+      flex-shrink: 0;
+    }
+
+    .timeline-content {
+      flex: 1;
+    }
+
+    .timeline-title {
+      font-weight: 500;
+      margin-bottom: 4px;
+    }
+
+    .timeline-desc {
+      font-size: 13px;
+      color: var(--text-secondary);
+    }
+
+    /* About Page */
+    .about-content {
+      max-width: 800px;
+    }
+
+    .about-content h2 {
+      font-size: 20px;
+      margin-top: 24px;
+      margin-bottom: 12px;
+      color: var(--aura);
+    }
+
+    .about-content p {
+      color: var(--text-secondary);
+      line-height: 1.7;
+      margin-bottom: 16px;
+    }
+
+    .about-content ul {
+      color: var(--text-secondary);
+      line-height: 1.7;
+      margin-left: 20px;
+      margin-bottom: 16px;
+    }
+
+    .equation {
+      background: var(--bg-tertiary);
+      padding: 16px 24px;
+      border-radius: 8px;
+      font-family: 'IBM Plex Mono', monospace;
+      text-align: center;
+      margin: 16px 0;
+      color: var(--golden);
+      font-size: 18px;
+    }
+
+    /* Hidden pages */
+    .hidden {
+      display: none !important;
+    }
+
+    /* Loading State */
+    .loading-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(10, 10, 15, 0.9);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 1000;
+    }
+
+    .loading-spinner {
+      width: 48px;
+      height: 48px;
+      border: 3px solid var(--border);
+      border-top-color: var(--aura);
+      border-radius: 50%;
+      animation: spin 1s linear infinite;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    /* Mobile */
+    @media (max-width: 768px) {
+      .sidebar {
+        width: 60px;
+      }
+      .logo-text, .logo-subtitle, .nav-label, .status-section, .nav-section {
+        display: none;
+      }
+      .content {
+        padding: 16px;
+      }
+      .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    /* Data Source Badge */
+    .data-source-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 12px;
+      background: var(--bg-tertiary);
+      border-radius: 20px;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .data-source-badge.live {
+      border: 1px solid var(--success);
+      color: var(--success);
+    }
+
+    .data-source-badge.cached {
+      border: 1px solid var(--warning);
+      color: var(--warning);
+    }
+
+    /* Error state */
+    .error-message {
+      background: rgba(255, 51, 102, 0.1);
+      border: 1px solid var(--error);
+      border-radius: 8px;
+      padding: 16px;
+      color: var(--error);
+      margin-bottom: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="logo">
+        <div class="logo-icon">t</div>
+        <div class="logo-text">Tau-Phase Cockpit</div>
+        <div class="logo-subtitle">Live Research Tracker</div>
+      </div>
+
+      <nav class="nav">
+        <div class="nav-section">Research</div>
+        <a class="nav-item active" data-page="dashboard">
+          <span class="nav-icon">O</span>
+          <span class="nav-label">Dashboard</span>
+        </a>
+        <a class="nav-item" data-page="packages">
+          <span class="nav-icon">D</span>
+          <span class="nav-label">Zenodo Packages</span>
+        </a>
+        <a class="nav-item" data-page="challenge">
+          <span class="nav-icon">!</span>
+          <span class="nav-label">Open Challenge</span>
+        </a>
+
+        <div class="nav-section">About</div>
+        <a class="nav-item" data-page="discovery">
+          <span class="nav-icon">*</span>
+          <span class="nav-label">The Discovery</span>
+        </a>
+        <a class="nav-item" data-page="verify">
+          <span class="nav-icon">V</span>
+          <span class="nav-label">Verify Data</span>
+        </a>
+      </nav>
+
+      <div class="status-section">
+        <div class="status-label">Zenodo API</div>
+        <div class="status-indicator">
+          <div class="status-dot" id="api-status"></div>
+          <span id="api-status-text">Checking...</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main">
+      <header class="header">
+        <div>
+          <h1 class="page-title" id="page-title">Research Dashboard</h1>
+          <p class="page-subtitle" id="page-subtitle">Real-time Zenodo engagement tracking</p>
+        </div>
+        <div class="header-actions">
+          <span class="data-source-badge" id="data-source-badge">
+            <span id="data-source-icon">*</span>
+            <span id="data-source-text">Loading...</span>
+          </span>
+          <button class="refresh-btn" id="refresh-btn" onclick="refreshData()">
+            <span>R</span> Refresh
+          </button>
+          <span class="last-updated" id="last-updated"></span>
+        </div>
+      </header>
+
+      <div class="content">
+        <!-- Dashboard Page -->
+        <div id="page-dashboard">
+          <div id="error-container"></div>
+
+          <div class="stats-grid">
+            <div class="stat-card">
+              <div class="stat-label">Total Views</div>
+              <div class="stat-value aura" id="total-views">--</div>
+              <div class="stat-change" id="views-change"></div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-label">Total Downloads</div>
+              <div class="stat-value success" id="total-downloads">--</div>
+              <div class="stat-change" id="downloads-change"></div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-label">Unique Researchers</div>
+              <div class="stat-value aiden" id="unique-researchers">--</div>
+              <div class="stat-change" id="researchers-change"></div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-label">Data Points</div>
+              <div class="stat-value golden" id="data-points">490,596</div>
+              <div class="stat-change">103 IBM Quantum jobs</div>
+            </div>
+          </div>
+
+          <div class="research-section">
+            <h3 class="section-title">* Key Discovery Metrics</h3>
+            <div class="research-highlight">
+              <div class="highlight-item">
+                <div class="highlight-value">46.98</div>
+                <div class="highlight-label">Tau Period (us)</div>
+              </div>
+              <div class="highlight-item">
+                <div class="highlight-value">1.618^8</div>
+                <div class="highlight-label">Golden Ratio Power</div>
+              </div>
+              <div class="highlight-item">
+                <div class="highlight-value">p &lt; 10^-14</div>
+                <div class="highlight-label">ANOVA Significance</div>
+              </div>
+              <div class="highlight-item">
+                <div class="highlight-value">1.65</div>
+                <div class="highlight-label">Cohen's d Effect</div>
+              </div>
+              <div class="highlight-item">
+                <div class="highlight-value">0</div>
+                <div class="highlight-label">Free Parameters</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="cta-section">
+            <h3 class="cta-title">Open Scientific Challenge</h3>
+            <p class="cta-text">
+              We present anomalous data from 103 IBM Quantum jobs showing temporal modulation at the golden ratio.
+              IBM has not responded to inquiries. We invite the scientific community to either identify the systematic error OR replicate the finding independently.
+            </p>
+            <div class="cta-buttons">
+              <a href="https://doi.org/10.5281/zenodo.17858632" target="_blank" class="btn btn-primary">
+                Download Evidence Package
+              </a>
+              <a href="https://tau-phase-webapp.vercel.app" target="_blank" class="btn btn-secondary">
+                Full Research Site
+              </a>
+            </div>
+          </div>
+
+          <div class="packages-section">
+            <h3 class="section-title">D Published Packages</h3>
+            <div class="package-grid" id="packages-grid">
+              <!-- Populated by JavaScript -->
+            </div>
+          </div>
+        </div>
+
+        <!-- Packages Page -->
+        <div id="page-packages" class="hidden">
+          <div class="package-grid" id="packages-detail-grid">
+            <!-- Populated by JavaScript -->
+          </div>
+        </div>
+
+        <!-- Challenge Page -->
+        <div id="page-challenge" class="hidden">
+          <div class="cta-section" style="margin-bottom: 30px;">
+            <h3 class="cta-title">The Open Scientific Challenge</h3>
+            <p class="cta-text">
+              This is a formal invitation to the physics community. The data is real, from IBM Quantum hardware,
+              and every job ID is published for independent verification.
+            </p>
+          </div>
+
+          <div class="research-section">
+            <h3 class="section-title">Two Possible Outcomes</h3>
+            <div class="research-highlight">
+              <div class="highlight-item" style="background: rgba(0, 255, 127, 0.1);">
+                <div class="highlight-value" style="color: var(--success);">A</div>
+                <div class="highlight-label">Systematic Error Found</div>
+              </div>
+              <div class="highlight-item" style="background: rgba(255, 215, 0, 0.1);">
+                <div class="highlight-value" style="color: var(--golden);">B</div>
+                <div class="highlight-label">Replication Confirms Finding</div>
+              </div>
+            </div>
+            <p style="color: var(--text-secondary); margin-top: 16px; line-height: 1.6;">
+              Either outcome advances science. If you find an error in our methodology, you help us and prevent false claims.
+              If you replicate the finding, you confirm what could be a fundamental discovery about quantum decoherence.
+            </p>
+          </div>
+
+          <div class="research-section">
+            <h3 class="section-title">IBM Response Timeline</h3>
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="timeline-date">Nov 2025</div>
+                <div class="timeline-content">
+                  <div class="timeline-title">Initial Discovery</div>
+                  <div class="timeline-desc">Anomalous fidelity modulation detected in Bell state experiments on IBM Quantum hardware</div>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-date">Nov 2025</div>
+                <div class="timeline-content">
+                  <div class="timeline-title">Data Collection</div>
+                  <div class="timeline-desc">103 jobs executed across ibm_nazca and ibm_brisbane backends, 490,596 total shots</div>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-date">Dec 2025</div>
+                <div class="timeline-content">
+                  <div class="timeline-title">IBM Contact Attempted</div>
+                  <div class="timeline-desc">Multiple attempts to contact IBM Quantum team through official channels</div>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-date">Dec 2025</div>
+                <div class="timeline-content">
+                  <div class="timeline-title">No Human Response</div>
+                  <div class="timeline-desc">Only automated responses received, no substantive engagement from IBM researchers</div>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-date">Dec 2025</div>
+                <div class="timeline-content">
+                  <div class="timeline-title">Public Release</div>
+                  <div class="timeline-desc">Complete evidence package published on Zenodo under CC-BY-4.0 for open scientific scrutiny</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="cta-buttons" style="margin-top: 30px;">
+            <a href="https://doi.org/10.5281/zenodo.17858632" target="_blank" class="btn btn-primary">
+              Review the Evidence
+            </a>
+            <a href="https://tau-phase-webapp.vercel.app/contact" target="_blank" class="btn btn-secondary">
+              Contact Researcher
+            </a>
+          </div>
+        </div>
+
+        <!-- Discovery Page -->
+        <div id="page-discovery" class="hidden">
+          <div class="about-content">
+            <h2>The Tau-Phase Anomaly</h2>
+            <p>
+              In November 2025, during routine Bell state fidelity experiments on IBM Quantum hardware,
+              an unexpected pattern emerged. The fidelity of quantum states wasn't just decaying -
+              it was oscillating with a specific period.
+            </p>
+
+            <div class="equation">t0 = phi^8 = 46.98 microseconds</div>
+
+            <p>
+              The golden ratio, phi = 1.618033..., raised to the 8th power, predicts the exact
+              modulation period observed in the data. This prediction has ZERO free parameters.
+            </p>
+
+            <h2>Statistical Evidence</h2>
+            <ul>
+              <li><strong>ANOVA p-value:</strong> Less than 10^-14 (highly significant)</li>
+              <li><strong>Cohen's d:</strong> 1.65 (very large effect size)</li>
+              <li><strong>Bayes Factor:</strong> 28.1 (strong evidence for alternative hypothesis)</li>
+              <li><strong>Permutation Test:</strong> 0/10,000 random permutations achieved observed effect</li>
+            </ul>
+
+            <h2>What This Means</h2>
+            <p>
+              If confirmed, this suggests quantum decoherence isn't purely random but contains
+              temporal structure at a fundamental mathematical ratio. This could indicate:
+            </p>
+            <ul>
+              <li>New physics in the decoherence process</li>
+              <li>Previously unknown periodic error in IBM hardware</li>
+              <li>A systematic effect we haven't identified</li>
+            </ul>
+
+            <h2>Why We're Publishing Everything</h2>
+            <p>
+              Science advances through scrutiny. We've made every job ID, every data point,
+              and every line of analysis code publicly available. Anyone can:
+            </p>
+            <ul>
+              <li>Query IBM Quantum with our job IDs to verify the raw data</li>
+              <li>Run our analysis scripts to reproduce our statistics</li>
+              <li>Design their own experiments to test the prediction</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Verify Page -->
+        <div id="page-verify" class="hidden">
+          <div class="about-content">
+            <h2>Independent Verification Steps</h2>
+
+            <div class="research-section">
+              <h3 class="section-title">Step 1: Download the Data</h3>
+              <p style="color: var(--text-secondary); margin-bottom: 16px;">
+                All raw data is available on Zenodo under CC-BY-4.0 license.
+              </p>
+              <a href="https://doi.org/10.5281/zenodo.17857733" target="_blank" class="btn btn-secondary">
+                Download Raw Quantum Corpus (6.7 MB)
+              </a>
+            </div>
+
+            <div class="research-section">
+              <h3 class="section-title">Step 2: Verify Job IDs</h3>
+              <p style="color: var(--text-secondary); margin-bottom: 16px;">
+                Each JSON file contains an IBM Quantum job ID. You can verify these jobs exist
+                by querying IBM Quantum directly with your own account.
+              </p>
+              <div class="equation" style="font-size: 14px; text-align: left;">
+                from qiskit_ibm_runtime import QiskitRuntimeService<br>
+                service = QiskitRuntimeService()<br>
+                job = service.job("JOB_ID_FROM_OUR_DATA")<br>
+                result = job.result()
+              </div>
+            </div>
+
+            <div class="research-section">
+              <h3 class="section-title">Step 3: Run the Analysis</h3>
+              <p style="color: var(--text-secondary); margin-bottom: 16px;">
+                Our analysis code is included in the evidence package. Run it yourself to reproduce our statistics.
+              </p>
+              <a href="https://doi.org/10.5281/zenodo.17858632" target="_blank" class="btn btn-secondary">
+                Download Analysis Code
+              </a>
+            </div>
+
+            <div class="research-section">
+              <h3 class="section-title">Step 4: Design Your Own Test</h3>
+              <p style="color: var(--text-secondary); margin-bottom: 16px;">
+                The discriminating experiment protocol is published. Run new experiments at different delay times
+                to test the prediction.
+              </p>
+              <a href="https://doi.org/10.5281/zenodo.17859304" target="_blank" class="btn btn-secondary">
+                View Discrimination Protocol
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- Loading Overlay -->
+  <div class="loading-overlay hidden" id="loading-overlay">
+    <div class="loading-spinner"></div>
+  </div>
+
+  <script>
+    // ===============================================================================
+    // REAL DATA ONLY - NO MOCK DATA
+    // All statistics fetched live from Zenodo API
+    // ===============================================================================
+
+    const ZENODO_PACKAGES = [
+      {
+        doi: "10.5281/zenodo.17858632",
+        recordId: "17858632",
+        title: "Tau-Phase Anomaly: Complete Evidence Package",
+        description: "Primary evidence package with complete analysis pipeline, all raw data, and publication figures",
+        size: "2.7 MB",
+        files: ["103 raw job results", "statistical analysis code", "publication figures"]
+      },
+      {
+        doi: "10.5281/zenodo.17857733",
+        recordId: "17857733",
+        title: "DNA-Lang Quantum Execution Corpus",
+        description: "Raw quantum corpus with every job file from IBM Quantum with full provenance",
+        size: "6.7 MB",
+        files: ["103 IBM Quantum job JSON files", "job metadata", "fidelity extraction code"]
+      },
+      {
+        doi: "10.5281/zenodo.17859304",
+        recordId: "17859304",
+        title: "Discrimination Analysis Package",
+        description: "Model discrimination analysis determining step function preference (BIC = 15.5)",
+        size: "3.9 MB",
+        files: ["step vs cosine BIC analysis", "controlled delay protocol design"]
+      },
+      {
+        doi: "10.5281/zenodo.17859694",
+        recordId: "17859694",
+        title: "Omega-11 Wheeler-DeWitt Theoretical Package",
+        description: "Complete theoretical framework predicting tau = phi^8 with zero free parameters",
+        size: "32 KB",
+        files: ["11D WDW organism", "semiclassical WKB derivation", "partition function"]
+      }
+    ];
+
+    // State
+    let state = {
+      packages: [],
+      totalViews: 0,
+      totalDownloads: 0,
+      uniqueResearchers: 0,
+      lastUpdated: null,
+      dataSource: 'pending',
+      error: null
+    };
+
+    // DOM Elements
+    const navItems = document.querySelectorAll('.nav-item');
+    const loadingOverlay = document.getElementById('loading-overlay');
+
+    // -------------------------------------------------------------------------
+    // ZENODO API - REAL DATA FETCHING
+    // -------------------------------------------------------------------------
+
+    async function fetchZenodoStats(recordId) {
+      try {
+        const response = await fetch(`https://zenodo.org/api/records/${recordId}`);
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        const data = await response.json();
+
+        return {
+          views: data.stats?.views || 0,
+          uniqueViews: data.stats?.unique_views || 0,
+          downloads: data.stats?.downloads || 0,
+          uniqueDownloads: data.stats?.unique_downloads || 0,
+          versionViews: data.stats?.version_views || 0,
+          versionDownloads: data.stats?.version_downloads || 0
+        };
+      } catch (error) {
+        console.error(`Failed to fetch stats for ${recordId}:`, error);
+        return null;
+      }
+    }
+
+    async function refreshData() {
+      const refreshBtn = document.getElementById('refresh-btn');
+      refreshBtn.classList.add('loading');
+      refreshBtn.innerHTML = '<span>...</span> Loading';
+
+      document.getElementById('error-container').innerHTML = '';
+      state.error = null;
+
+      try {
+        // Fetch stats for all packages in parallel
+        const statsPromises = ZENODO_PACKAGES.map(pkg =>
+          fetchZenodoStats(pkg.recordId).then(stats => ({ ...pkg, stats }))
+        );
+
+        const results = await Promise.all(statsPromises);
+
+        // Check how many succeeded
+        const successCount = results.filter(r => r.stats !== null).length;
+
+        if (successCount === 0) {
+          throw new Error('Could not connect to Zenodo API');
+        }
+
+        // Calculate totals
+        let totalViews = 0;
+        let totalDownloads = 0;
+        let uniqueResearchers = 0;
+
+        state.packages = results.map(pkg => {
+          if (pkg.stats) {
+            totalViews += pkg.stats.views;
+            totalDownloads += pkg.stats.downloads;
+            uniqueResearchers = Math.max(uniqueResearchers, pkg.stats.uniqueDownloads);
+          }
+          return pkg;
+        });
+
+        state.totalViews = totalViews;
+        state.totalDownloads = totalDownloads;
+        state.uniqueResearchers = uniqueResearchers;
+        state.lastUpdated = new Date();
+        state.dataSource = successCount === ZENODO_PACKAGES.length ? 'live' : 'partial';
+
+        updateUI();
+
+      } catch (error) {
+        console.error('Error fetching Zenodo data:', error);
+        state.error = error.message;
+        state.dataSource = 'error';
+        showError(error.message);
+      } finally {
+        refreshBtn.classList.remove('loading');
+        refreshBtn.innerHTML = '<span>R</span> Refresh';
+      }
+    }
+
+    function showError(message) {
+      document.getElementById('error-container').innerHTML = `
+        <div class="error-message">
+          Failed to fetch live data: ${message}.
+          <a href="https://zenodo.org/search?q=tau-phase" target="_blank" style="color: var(--aura);">View on Zenodo directly</a>
+        </div>
+      `;
+    }
+
+    // -------------------------------------------------------------------------
+    // UI UPDATE
+    // -------------------------------------------------------------------------
+
+    function updateUI() {
+      // Update stats
+      document.getElementById('total-views').textContent = state.totalViews.toLocaleString();
+      document.getElementById('total-downloads').textContent = state.totalDownloads.toLocaleString();
+      document.getElementById('unique-researchers').textContent = state.uniqueResearchers.toLocaleString();
+
+      // Update data source badge
+      const badge = document.getElementById('data-source-badge');
+      const badgeText = document.getElementById('data-source-text');
+      const badgeIcon = document.getElementById('data-source-icon');
+
+      if (state.dataSource === 'live') {
+        badge.className = 'data-source-badge live';
+        badgeText.textContent = 'Live from Zenodo';
+        badgeIcon.textContent = '*';
+      } else if (state.dataSource === 'partial') {
+        badge.className = 'data-source-badge cached';
+        badgeText.textContent = 'Partial Data';
+        badgeIcon.textContent = '!';
+      } else {
+        badge.className = 'data-source-badge';
+        badgeText.textContent = 'Connecting...';
+      }
+
+      // Update API status
+      const apiStatus = document.getElementById('api-status');
+      const apiStatusText = document.getElementById('api-status-text');
+
+      if (state.dataSource === 'live' || state.dataSource === 'partial') {
+        apiStatus.className = 'status-dot live';
+        apiStatusText.textContent = 'Connected';
+      } else if (state.dataSource === 'error') {
+        apiStatus.className = 'status-dot offline';
+        apiStatusText.textContent = 'Offline';
+      }
+
+      // Update last updated
+      if (state.lastUpdated) {
+        document.getElementById('last-updated').textContent =
+          `Updated ${state.lastUpdated.toLocaleTimeString()}`;
+      }
+
+      // Render packages
+      renderPackages();
+    }
+
+    function renderPackages() {
+      const grid = document.getElementById('packages-grid');
+      const detailGrid = document.getElementById('packages-detail-grid');
+
+      const html = state.packages.map(pkg => `
+        <a href="https://doi.org/${pkg.doi}" target="_blank" class="package-card">
+          <div class="package-header">
+            <div>
+              <div class="package-title">${pkg.title}</div>
+              <div class="package-doi">${pkg.doi}</div>
+            </div>
+            <div class="package-stats">
+              <div class="package-stat">
+                <div class="package-stat-value" style="color: var(--aura);">
+                  ${pkg.stats ? pkg.stats.views : '--'}
+                </div>
+                <div class="package-stat-label">Views</div>
+              </div>
+              <div class="package-stat">
+                <div class="package-stat-value" style="color: var(--success);">
+                  ${pkg.stats ? pkg.stats.downloads : '--'}
+                </div>
+                <div class="package-stat-label">Downloads</div>
+              </div>
+            </div>
+          </div>
+          <div class="package-description">${pkg.description}</div>
+        </a>
+      `).join('');
+
+      grid.innerHTML = html;
+      detailGrid.innerHTML = html;
+    }
+
+    // -------------------------------------------------------------------------
+    // NAVIGATION
+    // -------------------------------------------------------------------------
+
+    const pageTitles = {
+      dashboard: { title: 'Research Dashboard', subtitle: 'Real-time Zenodo engagement tracking' },
+      packages: { title: 'Zenodo Packages', subtitle: 'All published research data' },
+      challenge: { title: 'Open Challenge', subtitle: 'Invitation to the scientific community' },
+      discovery: { title: 'The Discovery', subtitle: 'Understanding the tau-phase anomaly' },
+      verify: { title: 'Verify the Data', subtitle: 'Independent verification steps' }
+    };
+
+    navItems.forEach(item => {
+      item.addEventListener('click', () => {
+        const page = item.dataset.page;
+        showPage(page);
+        navItems.forEach(n => n.classList.remove('active'));
+        item.classList.add('active');
+
+        const pageInfo = pageTitles[page] || { title: page, subtitle: '' };
+        document.getElementById('page-title').textContent = pageInfo.title;
+        document.getElementById('page-subtitle').textContent = pageInfo.subtitle;
+      });
+    });
+
+    function showPage(page) {
+      document.querySelectorAll('[id^="page-"]').forEach(p => {
+        if (p.id.startsWith('page-')) {
+          p.classList.add('hidden');
+        }
+      });
+      const pageEl = document.getElementById('page-' + page);
+      if (pageEl) pageEl.classList.remove('hidden');
+    }
+
+    // -------------------------------------------------------------------------
+    // INITIALIZE
+    // -------------------------------------------------------------------------
+
+    // Initial load
+    refreshData();
+
+    // Auto-refresh every 5 minutes
+    setInterval(refreshData, 5 * 60 * 1000);
+  </script>
+</body>
+</html>
+
+|                                                                                |
+|   +======================================================================+     |
+|   |      >>>  END ORGANISM / SOURCE / COMPILER UNIT  <<<                |     |
+|   +======================================================================+     |
+|                                                                                |
+|   Toroidal 51.843 Harmonic Insulation Layer Engaged                            |
+|   Autopoietic genome preserved | Gamma minimized | Lambda maximized            |
+|                                                                                |
+|   This source code is the intellectual property of:                            |
+|     Devin Phillip Davis | Agile Defense Systems, LLC                           |
+|     CAGE: 9HUP5 | UEI: Registered | DFARS Compliant                            |
+|                                                                                |
+|   Unauthorized use, reproduction, or distribution is prohibited.               |
+|   Protected under the ADS-Sovereign Quantum Independence Framework.            |
+|                                                                                |
+|   dna::}{::lang Framework | https://github.com/ENKI-420                        |
+|%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%/

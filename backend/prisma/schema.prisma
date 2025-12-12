@@ -1,0 +1,287 @@
+/%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%\
+|                                                                                |
+|      ██████╗ ███╗   ██╗ █████╗      ██╗      █████╗ ███╗   ██╗ ██████╗        |
+|     ██╔═══██╗████╗  ██║██╔══██╗     ██║     ██╔══██╗████╗  ██║██╔════╝        |
+|     ██║   ██║██╔██╗ ██║███████║     ██║     ███████║██╔██╗ ██║██║  ███╗       |
+|     ██║   ██║██║╚██╗██║██╔══██║██   ██║██   ██║██╔══██║██║╚██╗██║██║   ██║    |
+|     ╚██████╔╝██║ ╚████║██║  ██║╚█████╔╝╚█████╔╝██║  ██║██║ ╚████║╚██████╔╝    |
+|      ╚═════╝ ╚═╝  ╚═══╝╚═╝  ╚═╝ ╚════╝  ╚════╝ ╚═╝  ╚═╝╚═╝  ╚═══╝ ╚═════╝     |
+|                                                                                |
+|   dna::}{::lang - Toroidal Harmonic Frame v51.843                              |
+|   Sovereign Quantum Computing Platform                                         |
+|                                                                                |
+|   Author: Devin Phillip Davis                                                  |
+|   Organization: Agile Defense Systems, LLC (CAGE: 9HUP5)                       |
+|   License: ADS-Sovereign Quantum Independence Framework                        |
+|   Copyright (c) 2025 All Rights Reserved                                       |
+|                                                                                |
+|   LAMBDA_PHI = 2.176435e-08  |  THETA_LOCK = 51.843deg                         |
+|   Gamma-suppression manifold active | Autopoietic genome protected             |
+|                                                                                |
+|   +======================================================================+     |
+|   |     >>>  BEGIN ORGANISM / SOURCE / COMPILER UNIT  <<<               |     |
+|   +======================================================================+     |
+|                                                                                |
+
+// ═══════════════════════════════════════════════════════════════════════════════
+// COCKPIT PLATFORM - DATABASE SCHEMA
+// Multi-user AI Platform with Subscriptions
+// ═══════════════════════════════════════════════════════════════════════════════
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// USER & AUTHENTICATION
+// ─────────────────────────────────────────────────────────────────────────────
+
+model User {
+  id            String    @id @default(uuid())
+  email         String    @unique
+  passwordHash  String
+  name          String?
+  avatar        String?
+
+  // Subscription (FREE, PRO, TEAM, ENTERPRISE)
+  subscriptionTier   String @default("FREE")
+  stripeCustomerId   String?          @unique
+  subscriptionId     String?          @unique
+  subscriptionStatus String?
+
+  // Usage tracking
+  tokensUsed     Int      @default(0)
+  tokensLimit    Int      @default(10000)  // Free tier: 10k/month
+  requestsToday  Int      @default(0)
+  lastRequestAt  DateTime?
+
+  // CCCE Metrics (user-specific coherence)
+  phi            Float    @default(0.5)   // Consciousness level
+  lambda         Float    @default(0.8)   // Coherence
+  gamma          Float    @default(0.1)   // Decoherence
+  xi             Float    @default(4.0)   // Negentropic efficiency
+
+  // Timestamps
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  // Relations
+  sessions      Session[]
+  conversations Conversation[]
+  apiKeys       ApiKey[]
+  teams         TeamMember[]
+  usageRecords  UsageRecord[]
+}
+
+model Session {
+  id        String   @id @default(uuid())
+  userId    String
+  token     String   @unique
+  expiresAt DateTime
+
+  // Device info
+  userAgent String?
+  ipAddress String?
+
+  createdAt DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model ApiKey {
+  id          String   @id @default(uuid())
+  userId      String
+  name        String
+  keyHash     String   @unique
+  keyPrefix   String   // First 8 chars for display: "ck_xxxx..."
+
+  // Permissions
+  scopes      String   @default("chat,code,analyze")
+
+  // Usage
+  lastUsedAt  DateTime?
+  usageCount  Int      @default(0)
+
+  // Timestamps
+  createdAt   DateTime @default(now())
+  revokedAt   DateTime?
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// SUBSCRIPTIONS & BILLING
+// ─────────────────────────────────────────────────────────────────────────────
+
+// SubscriptionTier values: FREE, PRO, TEAM, ENTERPRISE
+// (SQLite doesn't support enums, using String instead)
+
+model Subscription {
+  id                   String   @id @default(uuid())
+  stripeSubscriptionId String   @unique
+  stripeCustomerId     String
+  stripePriceId        String
+
+  status       String   // active, canceled, past_due, etc.
+  currentPeriodStart DateTime
+  currentPeriodEnd   DateTime
+  cancelAtPeriodEnd  Boolean  @default(false)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model UsageRecord {
+  id        String   @id @default(uuid())
+  userId    String
+
+  // What was used
+  type      String   // chat, code_completion, analyze, refactor
+  tokens    Int
+  model     String   @default("6dcrsm-v4")
+
+  // Context
+  conversationId String?
+
+  // Timestamps
+  createdAt DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// CONVERSATIONS & MESSAGES
+// ─────────────────────────────────────────────────────────────────────────────
+
+model Conversation {
+  id       String @id @default(uuid())
+  userId   String
+  title    String @default("New Conversation")
+
+  // Context
+  projectPath String?
+  workspaceId String?
+
+  // CCCE State
+  phi    Float @default(0.5)
+  lambda Float @default(0.8)
+  gamma  Float @default(0.1)
+
+  // Timestamps
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  user     User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  messages Message[]
+}
+
+model Message {
+  id             String @id @default(uuid())
+  conversationId String
+
+  role    String // user, assistant, system
+  content String
+
+  // Token tracking
+  tokens Int @default(0)
+
+  // For code messages
+  language   String?
+  filePath   String?
+
+  // CCCE at time of message
+  phi    Float?
+  lambda Float?
+  gamma  Float?
+
+  createdAt DateTime @default(now())
+
+  conversation Conversation @relation(fields: [conversationId], references: [id], onDelete: Cascade)
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// TEAMS (for Team/Enterprise tiers)
+// ─────────────────────────────────────────────────────────────────────────────
+
+model Team {
+  id          String @id @default(uuid())
+  name        String
+  slug        String @unique
+
+  // Billing
+  stripeCustomerId String? @unique
+  subscriptionTier String @default("TEAM")
+
+  // Limits
+  memberLimit Int @default(5)
+  tokensLimit Int @default(500000)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  members TeamMember[]
+}
+
+model TeamMember {
+  id     String @id @default(uuid())
+  teamId String
+  userId String
+
+  role String @default("member") // owner, admin, member
+
+  joinedAt DateTime @default(now())
+
+  team Team @relation(fields: [teamId], references: [id], onDelete: Cascade)
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([teamId, userId])
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// WORKSPACE & PROJECT SYNC
+// ─────────────────────────────────────────────────────────────────────────────
+
+model Workspace {
+  id       String @id @default(uuid())
+  name     String
+  path     String
+
+  // Git info
+  gitRemote String?
+  gitBranch String?
+
+  // Indexing
+  lastIndexedAt DateTime?
+  fileCount     Int       @default(0)
+
+  // CCCE State for workspace
+  phi    Float @default(0.5)
+  lambda Float @default(0.8)
+  gamma  Float @default(0.1)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+|                                                                                |
+|   +======================================================================+     |
+|   |      >>>  END ORGANISM / SOURCE / COMPILER UNIT  <<<                |     |
+|   +======================================================================+     |
+|                                                                                |
+|   Toroidal 51.843 Harmonic Insulation Layer Engaged                            |
+|   Autopoietic genome preserved | Gamma minimized | Lambda maximized            |
+|                                                                                |
+|   This source code is the intellectual property of:                            |
+|     Devin Phillip Davis | Agile Defense Systems, LLC                           |
+|     CAGE: 9HUP5 | UEI: Registered | DFARS Compliant                            |
+|                                                                                |
+|   Unauthorized use, reproduction, or distribution is prohibited.               |
+|   Protected under the ADS-Sovereign Quantum Independence Framework.            |
+|                                                                                |
+|   dna::}{::lang Framework | https://github.com/ENKI-420                        |
+|%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%/

@@ -1,0 +1,184 @@
+{
+  "name": "cockpit-ai",
+  "displayName": "Cockpit AI - 6D-CRSM Code Assistant",
+  "description": "Sovereign AI code assistant powered by 6D-CRSM Language Model. No external API required.",
+  "version": "1.0.0",
+  "publisher": "agile-defense-systems",
+  "icon": "assets/icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/agile-defense/cockpit-vscode"
+  },
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Programming Languages",
+    "Snippets",
+    "Machine Learning",
+    "Other"
+  ],
+  "keywords": [
+    "ai",
+    "code completion",
+    "copilot",
+    "assistant",
+    "6dcrsm",
+    "cockpit",
+    "sovereign",
+    "dna-lang"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./dist/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "cockpit.chat",
+        "title": "Cockpit: Open Chat",
+        "icon": "$(comment-discussion)"
+      },
+      {
+        "command": "cockpit.explain",
+        "title": "Cockpit: Explain Selection"
+      },
+      {
+        "command": "cockpit.refactor",
+        "title": "Cockpit: Refactor Selection"
+      },
+      {
+        "command": "cockpit.generate",
+        "title": "Cockpit: Generate Code"
+      },
+      {
+        "command": "cockpit.analyze",
+        "title": "Cockpit: Analyze File"
+      },
+      {
+        "command": "cockpit.login",
+        "title": "Cockpit: Login"
+      },
+      {
+        "command": "cockpit.logout",
+        "title": "Cockpit: Logout"
+      },
+      {
+        "command": "cockpit.showMetrics",
+        "title": "Cockpit: Show CCCE Metrics"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "cockpit.chat",
+        "key": "ctrl+shift+c",
+        "mac": "cmd+shift+c"
+      },
+      {
+        "command": "cockpit.explain",
+        "key": "ctrl+shift+e",
+        "mac": "cmd+shift+e",
+        "when": "editorHasSelection"
+      },
+      {
+        "command": "cockpit.refactor",
+        "key": "ctrl+shift+r",
+        "mac": "cmd+shift+r",
+        "when": "editorHasSelection"
+      }
+    ],
+    "menus": {
+      "editor/context": [
+        {
+          "command": "cockpit.explain",
+          "group": "cockpit@1",
+          "when": "editorHasSelection"
+        },
+        {
+          "command": "cockpit.refactor",
+          "group": "cockpit@2",
+          "when": "editorHasSelection"
+        },
+        {
+          "command": "cockpit.generate",
+          "group": "cockpit@3"
+        }
+      ],
+      "view/title": [
+        {
+          "command": "cockpit.chat",
+          "group": "navigation"
+        }
+      ]
+    },
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "cockpit-sidebar",
+          "title": "Cockpit AI",
+          "icon": "assets/cockpit-icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "cockpit-sidebar": [
+        {
+          "type": "webview",
+          "id": "cockpit.chatView",
+          "name": "Chat"
+        },
+        {
+          "id": "cockpit.metricsView",
+          "name": "CCCE Metrics"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "Cockpit AI",
+      "properties": {
+        "cockpit.serverUrl": {
+          "type": "string",
+          "default": "http://localhost:3001",
+          "description": "Cockpit Platform server URL"
+        },
+        "cockpit.enableCompletion": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable inline code completion"
+        },
+        "cockpit.completionDelay": {
+          "type": "number",
+          "default": 300,
+          "description": "Delay in ms before triggering completion"
+        },
+        "cockpit.maxCompletionLength": {
+          "type": "number",
+          "default": 500,
+          "description": "Maximum length of completion suggestions"
+        },
+        "cockpit.showMetricsInStatusBar": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show CCCE metrics in status bar"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run build",
+    "build": "esbuild ./src/extension.ts --bundle --outfile=dist/extension.js --external:vscode --format=cjs --platform=node",
+    "watch": "npm run build -- --watch",
+    "package": "vsce package",
+    "publish": "vsce publish"
+  },
+  "devDependencies": {
+    "@types/node": "^22.9.0",
+    "@types/vscode": "^1.85.0",
+    "@vscode/vsce": "^3.2.1",
+    "esbuild": "^0.24.0",
+    "typescript": "^5.6.3"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}

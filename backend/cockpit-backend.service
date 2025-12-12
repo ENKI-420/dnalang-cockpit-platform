@@ -1,0 +1,20 @@
+[Unit]
+Description=Cockpit Platform Backend - 6D-CRSM AI Platform
+After=network.target
+
+[Service]
+Type=simple
+User=dnalang
+WorkingDirectory=/home/dnalang/cockpit-platform/backend
+Environment=NODE_ENV=production
+Environment=PORT=3001
+EnvironmentFile=/home/dnalang/cockpit-platform/backend/.env.production
+ExecStart=/usr/bin/node dist/index.js
+Restart=always
+RestartSec=10
+StandardOutput=syslog
+StandardError=syslog
+SyslogIdentifier=cockpit-backend
+
+[Install]
+WantedBy=multi-user.target
